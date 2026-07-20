@@ -24,7 +24,7 @@ from the content of those documents, with a "Sources used" citation panel on eve
 
 ```bash
 pip install -r requirements.txt
-cp .env.example .env   # then fill in your GROQ_API_KEY (and GEMINI_API_KEY if used)
+cp .env.example .env   # then fill in your GROQ_API_KEY
 streamlit run app.py
 ```
 
